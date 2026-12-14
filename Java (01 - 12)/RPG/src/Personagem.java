@@ -1,14 +1,16 @@
 public class Personagem {
 
-private String nome;
-private int nivel, vida, vidaInicial, defesa;
+    // Atributos
+    private String nome;
+    private int nivel, vida, vidaInicial, defesa;
 
+    // Construtor
     public Personagem(String nome, int nivel, int vidaInicial, int defesa) {
-        this.nome= nome;
-        this.nivel= nivel;
-        this.vida= vidaInicial;
-        this.vidaInicial= vidaInicial;
-        this.defesa= defesa;
+        this.nome = nome;
+        this.nivel = nivel;
+        this.vida = vidaInicial;
+        this.vidaInicial = vidaInicial;
+        this.defesa = defesa;
     }
 
     // getters
