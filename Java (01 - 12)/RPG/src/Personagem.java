@@ -13,8 +13,7 @@ public class Personagem {
         this.defesa = defesa;
     }
 
-    // getters
-
+    // Getters
     public String getNome() {
         return nome;
     }
@@ -39,18 +38,19 @@ public class Personagem {
       return 0; 
     }
 
+    // Métodos
     public void receberDano(int dano) {
-        int danoReal = dano - defesa;
-      if (danoReal < 0) {
+
+    int danoReal = dano - defesa;
+        if (danoReal < 0) {
         danoReal = 0;
-      }
-
-      vida -= danoReal;
-
-      if (vida < 0) {
+        }
         
-        vida = 0;
-      }
+        vida -= danoReal;
+
+        if (vida < 0) { 
+            vida = 0;
+        }
     }
 
     @Override

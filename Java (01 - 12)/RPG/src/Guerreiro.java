@@ -14,7 +14,7 @@ public class Guerreiro extends Personagem {
    // Dano do ataque específico da classe
    @Override
    public int calcularDano() {
-      System.out.println(getNome() + " ataca ferozmente!");
+      System.out.println(getNome() + " ataca com braveza!");
       return getNivel() * 2 + forca * 3;
    }
 
