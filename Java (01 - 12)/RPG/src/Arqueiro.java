@@ -1,11 +1,11 @@
 public class Arqueiro extends Personagem {
 
-    // Atributos (carlos)
+    // Atributos 
     private int precisao;
 
-    public Arqueiro(String nome, int nivel, int precisao) {
-        // Atributos no super e precisao (carlos)
-        super(nome, nivel, 50 + nivel * 10, 5);
+    public Arqueiro(String nome, int nivel, int precisao, int defesa) {
+        // Atributos no super e precisao 
+        super(nome, nivel, 50 + nivel * 10, nivel * 3 + precisao * 3);
         this.precisao = precisao;
     }
 
