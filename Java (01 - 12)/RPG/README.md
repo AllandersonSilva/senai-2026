@@ -1,7 +1,7 @@
 Alunos do grupo:
 Ester
 Carlos
-Jeffersom
+Jefferson
 Allan
 Pablo
 
